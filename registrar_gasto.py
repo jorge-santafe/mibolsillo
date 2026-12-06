@@ -30,6 +30,18 @@ def registrar_gasto():
             return
 
     descripcion = input("Descripción: ").strip()
+    while True:
+        try:
+            valor = int(input("Valor: "))
+
+            if valor <= 0:
+                print("El valor debe ser mayor a cero.")
+                continue
+
+            break
+
+        except ValueError:
+            print("Debe ingresar un número entero válido.")
 
     nuevo_gasto = {"categoria": categoria, "descripcion": descripcion, "valor": valor}
     datos = cargar_datos()
