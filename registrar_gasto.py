@@ -1,3 +1,6 @@
+from persistencia import cargar_datos, guardar_datos
+
+
 def registrar_gasto():
     print("\n======= REGISTRAR GASTO =======")
     print("""Seleccione una categoría: 
@@ -29,7 +32,7 @@ def registrar_gasto():
     descripcion = input("Descripción: ").strip()
 
     nuevo_gasto = {"categoria": categoria, "descripcion": descripcion, "valor": valor}
-    datos = cargar()
+    datos = cargar_datos()
     datos["gasto"].append(nuevo_gasto)
     guardar_datos(datos)
     print("Se registro el gasto correctamente")
