@@ -5,7 +5,7 @@ def ver_total():
     datos = cargar_datos()
     total = 0
 
-    for gasto in datos["gastos"]:
-        total = total + gasto["valor"]
+    for gasto in datos["gasto"]:
+        total += gasto["valor"]
 
     return total
