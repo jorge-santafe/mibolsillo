@@ -1,4 +1,4 @@
-from persitencia import cargar_datos
+from persistencia import cargar_datos
 
 
 def listar_gastos():
